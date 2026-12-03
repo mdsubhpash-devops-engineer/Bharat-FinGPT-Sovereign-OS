@@ -4,7 +4,7 @@ import os
 
 st.set_page_config(page_title="Bharat FinGPT - Sovereign OS", page_icon="🇮🇳", layout="wide", initial_sidebar_state="collapsed")
 
-# --- RBI OFFICIAL FONT + LOOK ---
+# --- RBI OFFICIAL + ALL GOLDEN RULES FIXED ---
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Noto+Serif:wght@400;600;700&display=swap');
@@ -16,15 +16,18 @@ h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif !important; font-we
 .official-header span { color: #FFD700; }
 input, textarea, select, [data-baseweb="select"] { background-color: #FFFFFF !important; color: #000000 !important; border: 1px solid #0A2A5E !important; }
 div[data-baseweb="select"] > div { background-color: #FFFFFF !important; color: #000000 !important; }
+/* ASK BUTTON - WHITE TEXT - NEVER BLACK AGAIN */
 .stButton > button { background-color: #0A2A5E !important; color: white !important; font-family: 'Noto Serif', serif !important; font-weight: 700 !important; letter-spacing: 1px !important; border-radius: 4px !important; padding: 8px 30px !important; }
+.stButton > button p, .stButton > button div, .stButton > button span { color: white !important; }
 .stTabs [data-baseweb="tab"] { font-family: 'Noto Serif', serif !important; font-weight: 700 !important; color: #0A2A5E !important; font-size: 16px !important; }
 div[data-testid="stMetric"] { background: #F8F9FA; border: 1px solid #0A2A5E; border-left: 5px solid #FF9933; padding: 15px; border-radius: 6px; }
+.demo-badge { background: #FFF3CD; border: 1px solid #FF9933; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: 700; color: #000000 !important; margin-bottom: 15px; }
 </style>
 <div class="tricolor-bar"></div>
 <div class="official-header">GOVERNMENT OF INDIA • <span>BHARAT FINGPT</span> • SOVEREIGN OS • DATA IN INDIA | DECISION IN INDIA</div>
+<div class="demo-badge">⚠️ DEMO DATA ONLY - For Demonstration Purpose - Not Real Bank Data</div>
 """, unsafe_allow_html=True)
 
-# LOGO - Subhan Pasha - Safe - File lekapoina aagadu
 if os.path.exists("logo.png"):
     st.image("logo.png", width=130)
 else:
@@ -68,4 +71,4 @@ with tab3:
     st.write("50,000 Transactions -> 0 Dollar Difference | 5 Days -> 4 Hours")
 
 st.markdown("---")
-st.caption("Copyright (c) 2026 Subhan Pasha | Bharat FinGPT™ | All Rights Reserved")
+st.caption("Copyright (c) 2026 Subhan Pasha | Bharat FinGPT™ | All Rights Reserved | Demo Data Only")
