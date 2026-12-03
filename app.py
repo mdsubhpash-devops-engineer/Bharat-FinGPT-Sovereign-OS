@@ -1,6 +1,6 @@
-﻿import streamlit as st
+import streamlit as st
 import datetime
-st.set_page_config(page_title="Bharat FinGPT - Sovereign OS", page_icon="🇮🇳")
+st.set_page_config(page_title="Bharat FinGPT - Sovereign OS", page_icon="????")
 st.title("Bharat FinGPT - Sovereign OS")
 st.caption("Data in India | Decision in India | Vijayawada DC")
 farmers = {
@@ -25,7 +25,7 @@ with tab2:
     st.write("Duplicate Check: No Duplicate Found")
     st.write("Audit Log:")
     for log in st.session_state.audit:
-        st.code(log)
+        st.write(log)
 with tab3:
     st.metric("US Server / Year", ".67M")
     st.metric("Bharat FinGPT / Year", "")
