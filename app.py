@@ -1,10 +1,34 @@
 import streamlit as st
 import datetime
+import os
 
-st.set_page_config(page_title="Bharat FinGPT - Sovereign OS", page_icon="🇮🇳")
+st.set_page_config(page_title="Bharat FinGPT - Sovereign OS", page_icon="🇮🇳", layout="wide", initial_sidebar_state="collapsed")
 
-# LOGO - Subhan Pasha
-st.image("logo.png", width=130)
+# --- RBI OFFICIAL FONT + LOOK ---
+st.markdown("""
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Noto+Serif:wght@400;600;700&display=swap');
+html, body, [class*="css"] { font-family: 'Noto Serif', Georgia, serif !important; }
+h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif !important; font-weight: 800 !important; color: #0A2A5E !important; letter-spacing: 0.5px !important; text-transform: uppercase; }
+.stApp { background-color: #FFFFFF !important; }
+.tricolor-bar { height: 8px; background: linear-gradient(to right, #FF9933 33%, #FFFFFF 33%, #FFFFFF 66%, #138808 66%); border-bottom: 1px solid #ddd; margin: -60px -60px 20px -60px; }
+.official-header { background: #0A2A5E; color: white !important; padding: 12px 20px; border-radius: 6px; text-align: center; font-family: 'Noto Serif', serif; font-weight: 700; letter-spacing: 1px; margin-bottom: 20px; }
+.official-header span { color: #FFD700; }
+input, textarea, select, [data-baseweb="select"] { background-color: #FFFFFF !important; color: #000000 !important; border: 1px solid #0A2A5E !important; }
+div[data-baseweb="select"] > div { background-color: #FFFFFF !important; color: #000000 !important; }
+.stButton > button { background-color: #0A2A5E !important; color: white !important; font-family: 'Noto Serif', serif !important; font-weight: 700 !important; letter-spacing: 1px !important; border-radius: 4px !important; padding: 8px 30px !important; }
+.stTabs [data-baseweb="tab"] { font-family: 'Noto Serif', serif !important; font-weight: 700 !important; color: #0A2A5E !important; font-size: 16px !important; }
+div[data-testid="stMetric"] { background: #F8F9FA; border: 1px solid #0A2A5E; border-left: 5px solid #FF9933; padding: 15px; border-radius: 6px; }
+</style>
+<div class="tricolor-bar"></div>
+<div class="official-header">GOVERNMENT OF INDIA • <span>BHARAT FINGPT</span> • SOVEREIGN OS • DATA IN INDIA | DECISION IN INDIA</div>
+""", unsafe_allow_html=True)
+
+# LOGO - Subhan Pasha - Safe - File lekapoina aagadu
+if os.path.exists("logo.png"):
+    st.image("logo.png", width=130)
+else:
+    st.markdown("### 🇮🇳 Bharat FinGPT")
 st.title("🇮🇳 Bharat FinGPT - Sovereign OS")
 st.caption("Data in India | Decision in India | Vijayawada DC | © 2026 Subhan Pasha")
 
